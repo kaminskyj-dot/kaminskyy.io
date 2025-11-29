@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Сайт с картинками</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Montserrat', sans-serif; background: #f0f2f5; color: #333; }
+
+    header {
+      background: #1e3c72;
+      color: white;
+      padding: 15px 30px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #f7d038;
+    }
+
+    .section {
+      min-height: 100vh;
+      padding: 100px 20px 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #home {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      color: white;
+    }
+
+    .container {
+      max-width: 800px;
+      background: rgba(0,0,0,0.5);
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    h2 { font-size: 2.5em; margin-bottom: 20px; }
+    p { font-size: 1.2em; line-height: 1.6; margin-bottom: 30px; }
+
+    a.button {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #1e3c72;
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a.button:hover {
+      background: #16335e;
+    }
+
+    #about .about-content {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    #about img {
+      max-width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      font-size: 1.1em;
+    }
+
+    .contact-info i {
+      margin-right: 10px;
+      color: #1e3c72;
+    }
+
+    #contact img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 15px;
+      margin-top: 30px;
+    }
+
+    footer {
+      background: #1e3c72;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      #about .about-content {
+        flex-direction: column;
+      }
+
+      h2 { font-size: 2em; }
+      p { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Мой Сайт</h1>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="section" id="home">
+    <div class="container">
+      <h2>Добро пожаловать!</h2>
+      <p>Это современный сайт с фоновыми изображениями и адаптивным дизайном.</p>
+      <a href="#about" class="button">Узнать больше</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2>О нас</h2>
+      <div class="about-content">
+        <img src="https://images.unsplash.com/photo-1581093588401-7e0cdfbb6791" alt="О нас">
+        <p>Мы команда, увлечённая веб-дизайном. Создаём сайты с нуля, с вниманием к каждой детали и хорошим вкусом.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2>Контакты</h2>
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> example@email.com</p>
+        <p><i class="fas fa-phone"></i> +48 880 735 477</p>
+        <p><i class="fas fa-map-marker-alt"></i> г. Варшава, Польша</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a" alt="Контакты">
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Мой Сайт. Все права защищены.
+  </footer>
+
+</body>
+</html>
